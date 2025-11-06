@@ -1,0 +1,21 @@
+Grafici
+
+
+
+
+
+python trading_agent.py --db trading.db --start 2018-01-01 --end 2020-01-10 --tp-list 0.01,0.02,0.03,0.04,0.05 --buy-on-dip 0.05,0.10,0.15 --stop-loss-list 0,0.10,0.20 --same-window --windows 50,100,200 --rolling --rolling-max-windows 3 --debug
+python trading_agent.py --db trading.db --start 2018-01-01 --end 2020-01-10 --tp-list 0.01,0.02,0.03,0.04,0.05 --buy-on-dip 0.05,0.10,0.15,0.20 --stop-loss-list 0,0.10,0.20 --same-window --windows 10,50,100,200,300 --rolling --rolling-max-windows 3 --confirm-both --debug
+python trading_agent_patched.py --db trading.db --start 2018-01-01 --end 2020-01-10 --tp-list 0.01,0.02,0.03,0.04,0.0 --buy-on-dip 0.05,0.10,0.15,0.20 --stop-loss-list 0,0.10,0.20 --same-window --windows 10,50,100,200,300 --rolling --rolling-max-windows 3 --commission 1.0 --commission-pct 0.0005 --slippage-bps 10 --min-holding-days 3 --debug
+
+
+python trading_agent.py --db trading.db --start 2018-01-01 --end 2019-06-01 --tp-list 0.01,0.03,0.05 --stop-loss-list 0,0.10,0.20 --buy-on-dip 0.05,0.10,0.15 --same-window --windows 50,100,200 --rolling --rolling-every month --rolling-max-windows 3 --rolling-workers 2 --debug --rolling-write-detail --rolling-write-avg
+
+python trading_agent.py --db trading.db --start 2005-01-01 --end 2025-01-01 --tp-list 0.01,0.02,0.03,0.04,0.05 --buy-on-dip 0.05,0.10,0.15,0.20 --stop-loss-list 0,0.10,0.20 --same-window --windows 10,50,100,200,300 --confirm-both --rolling --rolling-every month --rolling-max-windows 240 --rolling-workers 8 --rolling-write-avg --rolling-write-detail --debug
+
+python trading_agent.py --db trading.db --start 2005-01-01 --end 2025-01-01 --tp-list 0.01,0.02,0.03,0.04,0.05 --buy-on-dip 0.05,0.10,0.15,0.20 --stop-loss-list 0,0.10,0.20 --same-window --windows 10,50,100,200,300 --confirm-both --dip-mode drawdown --dip-lookback 60 --min-holding-days 3 --slippage-bps 10 --rolling --rolling-every month --rolling-max-windows 240 --rolling-workers 8 --rolling-write-avg --rolling-write-detail --debug
+
+python trading_agent.py --db trading.db --start 2005-01-01 --end 2025-01-01 --tp-list 0.01,0.02,0.03,0.04,0.05 --stop-loss-list 0,0.10,0.20 --buy-on-dip 0.05,0.10,0.15 --same-window --windows 10,50,100,200 --set-aside-list 0.1,0.5,0.9 --rolling --rolling-every month --rolling-workers 8 --rolling-write-avg --rolling-write-detail --debug
+
+python trading_agent.py --db trading.db --start 2005-01-01 --end 2025-01-01 --tp-list 0.01,0.02,0.03,0.04,0.05 --stop-loss-list 0,0.10,0.20 --buy-on-dip 0.05,0.10,0.15 --same-window --windows 10,50,100,200 --rolling --rolling-every month --rolling-max-windows 240 --rolling-workers 8 --rolling-write-avg --rolling-write-detail --buy-amount-list 10000,5000,1000 --start-cash 100000 --debug
+python trading_agent.py --db trading.db --start 2005-01-01 --end 2025-01-01 --tp-list 0.01,0.02,0.03,0.04,0.05 --stop-loss-list 0,0.10,0.20 --buy-on-dip 0.05,0.10,0.15 --same-window --windows 10,50,100,200 --rolling --rolling-every month --rolling-max-windows 240 --rolling-workers 8 --rolling-write-avg --rolling-write-detail --buy-amount-list 10000,5000,1000 --start-cash 100000 --debug --selection-mode signal,random,volume

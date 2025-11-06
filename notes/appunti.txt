@@ -1,0 +1,7 @@
+open(t) --> Log(open(t)/close(t-1))
+close(t) --> Log(close(t)/close(t-1))
+high(t) --> Log(high(t)/close(t-1))
+low(t) --> Log (low(t)/close(t-1))
+
+Trader Agent -> Strategie e Loop 100 
+Predicter -> Modello da trainare su tutto il dataset con vari algoritmi

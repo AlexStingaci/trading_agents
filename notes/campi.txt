@@ -1,0 +1,47 @@
+strategy → nome della strategia usata (es. MA, LR, ecc.).
+
+tp → take profit, la soglia di uscita in profitto (es. 0.02 = 2%).
+
+period → intervallo temporale del backtest (es. 2025-01-01→2025-07-25).
+
+start_cash → capitale iniziale all’avvio.
+
+final_cash → capitale liquido finale (senza posizioni aperte).
+
+final_to_start_ratio → rapporto finale/inziale (final_cash ÷ start_cash).
+
+roi_pct → return on investment in %, guadagno rispetto al capitale iniziale.
+
+guadagno_totale_finale → profitto netto assoluto in €/$ (final_cash − start_cash).
+
+reserved_total → valore ancora “bloccato” in posizioni aperte.
+
+realized_pnl → profit & loss realizzato (trade chiusi).
+
+liquidation_pnl → guadagni o perdite da liquidazioni forzate.
+
+total_pnl → pnl totale (realizzato + eventuali liquidazioni).
+
+trades_total → numero totale di trade eseguiti.
+
+closed_trades → numero di trade chiusi (non più aperti a fine periodo).
+
+win_rate_pct → % dei trade chiusi in profitto.
+
+avg_trade_pnl → pnl medio per trade.
+
+median_trade_pnl → pnl mediano (quello del trade “centrale” in distribuzione).
+
+gross_profit → somma di tutti i profitti dei trade vincenti.
+
+gross_loss → somma di tutte le perdite dei trade perdenti.
+
+profit_factor → rapporto gross_profit ÷ gross_loss ( >1 = strategia profittevole).
+
+tp_hits → numero di volte che il take profit è stato raggiunto.
+
+sl_hits → numero di volte che lo stop loss è stato colpito.
+
+eod_liquidations → liquidazioni a fine giornata/per periodo (es. chiusura forzata).
+
+avg_holding_days → durata media (in giorni) di un trade.

@@ -1,0 +1,27 @@
+db_path: trading.db
+start: '2025-01-01'
+end: '2025-07-25'
+start_cash: 10000.0
+commission: 1.0
+min_spend: 1000.0
+sma_window: 100
+lr_window: 100
+tp_list:
+- 0.01
+- 0.02
+- 0.03
+- 0.04
+- 0.05
+alloc_pct: 0.2
+max_positions: 5
+stop_loss: 0.03
+min_price: 1.0
+confirm_both: false
+auto_sync: false
+tickers: null
+period: 2025-01-01→2025-07-25
+generated_at: '20250923_235150'
+generated_files:
+  summary_csv: results_summary_2025-01-01_2025-07-25_20250923_235150.csv
+  trades_csv: results_trades_2025-01-01_2025-07-25_20250923_235150.csv
+  config_yaml: results_config_2025-01-01_2025-07-25_20250923_235150.yaml
