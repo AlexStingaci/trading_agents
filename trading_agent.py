@@ -63,7 +63,7 @@ class Config:
 
     # gestione portafoglio extra (se usati altrove)
     alloc_pct: float = 0.2
-    max_positions: int = 100
+    max_positions: int = 5
 
         # realismo esecuzione
     min_holding_days: int = 0     # es. 3 o 5 per limitare turnover
@@ -1245,7 +1245,7 @@ def main():
         lr_windows_list=lr_windows_list,
         set_aside_pct_list=set_aside_list,
         alloc_pct=0.2,
-        max_positions=100,
+        max_positions=5,
       
         buy_amount_list=buy_amount_list,
         exclusive_per_ticker=args.exclusive_per_ticker,
